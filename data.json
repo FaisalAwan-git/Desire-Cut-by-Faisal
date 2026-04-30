@@ -1,0 +1,127 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin",
+      "email": "admin@example.com",
+      "password": "password",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Barber Faisal",
+      "email": "faisal@example.com",
+      "password": "password",
+      "role": "barber"
+    },
+    {
+      "id": "1777440803893",
+      "name": "asad",
+      "email": "asad@barber.com",
+      "password": "Faisal.123",
+      "role": "barber"
+    },
+    {
+      "id": "1777440821966",
+      "name": "faisal",
+      "email": "faisal@barber.com",
+      "password": "Faisal.123",
+      "role": "user"
+    },
+    {
+      "id": "1777452853297",
+      "name": "Arif",
+      "email": "Arif@gmail.com",
+      "password": "Arif.123",
+      "role": "barber"
+    },
+    {
+      "id": "1777452883427",
+      "name": "Usman",
+      "email": "Usman@gmail.com",
+      "password": "Usman.123",
+      "role": "user"
+    },
+    {
+      "id": "1777544090909",
+      "name": "faisal",
+      "email": "faisal@gmail.com",
+      "password": "12345",
+      "role": "user"
+    }
+  ],
+  "appointments": [
+    {
+      "id": "1777440852361",
+      "userId": "1777440821966",
+      "barberId": "1777440803893",
+      "date": "2026-02-01",
+      "time": "10:30",
+      "status": "confirmed"
+    },
+    {
+      "id": "1777441616614",
+      "userId": "1777440821966",
+      "barberId": "1777440803893",
+      "date": "2026-10-24",
+      "time": "14:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "1777441950225",
+      "userId": "1777440821966",
+      "barberId": "1777440803893",
+      "date": "2026-01-26",
+      "time": "14:00",
+      "status": "pending"
+    },
+    {
+      "id": "1777442299463",
+      "userId": "1777440821966",
+      "barberId": "1777440803893",
+      "date": "2026-02-26",
+      "time": "14:00",
+      "status": "pending"
+    },
+    {
+      "id": "1777452920944",
+      "userId": "1777452883427",
+      "barberId": "1777452853297",
+      "date": "2026-04-30",
+      "time": "15:00",
+      "status": "confirmed"
+    },
+    {
+      "id": "1777540202150",
+      "userId": "1777452883427",
+      "barberId": "1777452853297",
+      "date": "2026-04-30",
+      "time": "09:00",
+      "status": "cancelled"
+    },
+    {
+      "id": "1777540228220",
+      "userId": "1777452883427",
+      "barberId": "1777452853297",
+      "date": "2026-04-30",
+      "time": "09:00",
+      "status": "pending"
+    },
+    {
+      "id": "1777544122501",
+      "userId": "1777544090909",
+      "barberId": "1777452853297",
+      "date": "2026-04-30",
+      "time": "10:00",
+      "status": "pending"
+    },
+    {
+      "id": "1777544390028",
+      "userId": "1777544090909",
+      "barberId": "1777452853297",
+      "date": "2026-04-30",
+      "time": "11:00",
+      "status": "pending"
+    }
+  ]
+}
